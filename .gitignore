@@ -1,0 +1,20 @@
+# Large files / archives
+*.zip
+*.tar.gz
+*.rar
+
+# Dependencies
+node_modules/
+*/node_modules/
+*/*/node_modules/
+
+# Next.js build
+.next/
+*/.next/
+*/*/.next/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!*.example
